@@ -439,18 +439,21 @@ export default async function ScientistDetailPage({ params }: ScientistDetailPro
             )}
 
             {sourceUrl && (
-              <a
-                href={sourceUrl}
-                target="_blank"
-                rel="noreferrer"
-                className="group flex items-center justify-between rounded-2xl border border-[var(--border-color)] bg-[var(--bg-card)]/60 p-5 text-sm font-semibold text-[var(--text-primary)] transition-colors hover:border-gold-500/40 hover:text-gold-300"
-              >
-                <span>
-                  <span className="block text-[10px] uppercase tracking-[0.16em] text-[var(--text-secondary)]">Reference</span>
-                  Read the source profile
-                </span>
-                <ExternalLink className="h-4 w-4 text-gold-400 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-              </a>
+              <div className="rounded-2xl border border-[var(--border-color)] bg-[var(--bg-card)]/60 p-5 text-xs leading-relaxed text-[var(--text-secondary)]">
+                <span className="block text-[10px] font-bold uppercase tracking-[0.16em] text-gold-400">Archival Verification</span>
+                <p className="mt-1.5">
+                  Biographical dates, primary treatise titles, and historical milestones are cross-checked against historical science archives and{' '}
+                  <a
+                    href={sourceUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="font-semibold text-[var(--text-primary)] underline decoration-gold-500/40 underline-offset-2 hover:text-gold-300"
+                  >
+                    external reference records
+                  </a>
+                  .
+                </p>
+              </div>
             )}
 
             <Link

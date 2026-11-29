@@ -87,13 +87,13 @@ const ARCHIVE_BOOKS: ScienceBook[] = [
       downloadEpubUrl: 'https://www.gutenberg.org/ebooks/2009.epub3.images',
       iaDetailsUrl: 'https://archive.org/details/originofspeciesb00darw_0',
     },
-    content: `Published on 24 November 1859, On the Origin of Species by Means of Natural Selection is considered the foundation of evolutionary biology. Darwin introduced the revolutionary scientific idea that populations evolve over generations through natural selection.
+    content: `Published in London on 24 November 1859, On the Origin of Species by Means of Natural Selection, or the Preservation of Favoured Races in the Struggle for Life established evolutionary biology as a rigorous empirical discipline. Rather than merely proposing that species change over time—an idea floated earlier without a convincing mechanism by Lamarck and Erasmus Darwin—Charles Darwin demonstrated a testable population-level mechanism: natural selection acting on heritable variation.
 
-Drawing on two decades of work that began with his five-year voyage aboard HMS Beagle, along with evidence from animal breeding, fossils and geography, Darwin presented comprehensive empirical evidence that the diversity of life arose by common descent through a branching pattern of evolution.
+Drawing on more than twenty years of notes that began during his 1831–1836 voyage aboard HMS Beagle, alongside correspondence with breeders, naturalists, and geologists worldwide, Darwin structured the book as “one long argument.” He opens with artificial selection in domestic pigeons, livestock, and crops to show how cumulative selection alters morphology across generations, then demonstrates how Malthusian population pressure in nature creates an ongoing struggle for existence in which variants better adapted to local ecological niches leave more surviving offspring.
 
-The book provoked immediate international debate across scientific, philosophical, and theological spheres. Darwin rigorously anticipated counter-arguments, dedicating entire chapters to difficulties on theory, hybridism, the imperfection of the geological record, and geographical distribution.
+In the middle chapters, Darwin confronts the hardest possible scientific objections head-on: the rarity of transitional fossils in an imperfectly preserved geological record, the step-by-step evolution of complex organs such as the vertebrate eye and social insect instincts, sterility in interspecific hybrids, oceanic island biogeography, and the nested hierarchy of comparative anatomy and embryology.
 
-Today natural selection, combined with genetics, is the central organizing idea of biology. The edition linked here is a late printing of the revised text, which Darwin updated several times after 1859.`,
+Combined in the twentieth century with Gregor Mendel’s particulate genetics, population statistics, and molecular DNA sequencing (the Modern Evolutionary Synthesis), common descent with modification remains the central unifying framework of the life sciences. The public-domain edition referenced here reproduces the revised sixth edition text.`,
   },
   {
     id: 'book-2',
@@ -131,13 +131,13 @@ Today natural selection, combined with genetics, is the central organizing idea 
       downloadEpubUrl: 'https://archive.org/download/bub_gb_KaAIAAAAIAAJ/bub_gb_KaAIAAAAIAAJ.epub',
       iaDetailsUrl: 'https://archive.org/details/bub_gb_KaAIAAAAIAAJ',
     },
-    content: `First published on 5 July 1687, the Principia Mathematica is often ranked among the most influential books in the history of science. Newton stated his three fundamental laws of motion: the law of inertia, force equals mass times acceleration (F=ma), and the law of reciprocal action and reaction.
+    content: `First published in Latin on 5 July 1687 with the encouragement and financial backing of astronomer Edmond Halley, Isaac Newton’s Philosophiæ Naturalis Principia Mathematica (Mathematical Principles of Natural Philosophy) laid the axiomatic foundations of classical mechanics, fluid dynamics, and celestial gravitation.
 
-In the third book, "The System of the World," Newton demonstrated that the very force causing an apple to fall to the earth also holds the Moon in its orbit and governs the motions of all planets and comets around the Sun — thereby creating the first mathematical unification of terrestrial and celestial physics.
+Newton opens with precise quantitative definitions of mass (quantity of matter), momentum (quantity of motion), and impressed and centripetal forces, followed by his three Axioms, or Laws of Motion: the law of inertia; the proportionality of change in momentum to impressed force; and the equality of action and opposite reaction between interacting bodies.
 
-Newton wrote the proofs mostly in the language of classical geometry, with limiting arguments related to his calculus, and he showed how Johannes Kepler’s laws of planetary motion follow from an inverse-square force. The original was in Latin; the free edition linked here is the 1848 American printing of Andrew Motte’s English translation.
+In Book I, using geometric limit arguments (“first and ultimate ratios”) that bridge classical Euclidean geometry and infinitesimal calculus, Newton analyses motion under central forces in free space. He proves that Kepler’s second law (equal areas swept in equal times) holds for any central force, and that elliptical, parabolic, or hyperbolic conic-section orbits uniquely correspond to a force varying inversely with the square of distance (1/r²). He also proves his celebrated **shell theorem**: a spherically symmetric body attracts external masses as though its entire mass were concentrated at its centre.
 
-Newtonian mechanics remains accurate enough for most engineering, from bridges and aircraft to many spacecraft trajectories.`,
+Book II investigates motion through resisting fluids, pendulum damping, wave propagation, and the speed of sound while mathematically refuting René Descartes’s vortex cosmology. Book III (“The System of the World”) opens with Newton’s four Rules of Reasoning in Philosophy and applies universal gravitation to the real Solar System—calculating the relative masses of Jupiter, Saturn, and Earth from their satellites, explaining Earth’s oblate equatorial bulge, deriving the lunar and solar ocean tides, accounting for the precession of the equinoxes, and computing the trajectories of comets such as the Great Comet of 1680.`,
   },
   {
     id: 'book-3',
@@ -175,13 +175,13 @@ Newtonian mechanics remains accurate enough for most engineering, from bridges a
       downloadEpubUrl: 'https://archive.org/download/cu31924011804774/cu31924011804774.epub',
       iaDetailsUrl: 'https://archive.org/details/cu31924011804774',
     },
-    content: `Written by Albert Einstein in 1916 and translated into English by Robert W. Lawson in 1920, this book was expressly intended for anyone who, from a general scientific viewpoint, is interested in the theory of relativity but lacks the apparatus of theoretical physics.
+    content: `Written by Albert Einstein in Berlin late in 1916—just months after completing his gravitational field equations—and translated into English by physicist Robert W. Lawson in 1920, Relativity: The Special and the General Theory was crafted for educated general readers who wanted to follow the physical logic of spacetime without tensor calculus.
 
-In Part I, Einstein outlines Special Relativity: the constancy of the speed of light in all inertial reference frames, the relativity of simultaneity, Lorentz transformations, time dilation, length contraction, and the equivalence of mass and energy embodied in E=mc².
+In Part I (The Special Theory of Relativity), Einstein begins by scrutinizing how we measure spatial coordinates with rigid rods and time with synchronized clocks. Resolving the apparent conflict between the principle of relativity in mechanics and the constant speed of light c in Maxwell’s electrodynamics, he uses his famous railway-embankment lightning thought experiment to demonstrate that simultaneity is relative to the observer’s state of motion. From that foundation he derives kinematic time dilation, Lorentz-FitzGerald length contraction, the relativistic velocity-addition theorem, Hermann Minkowski’s four-dimensional spacetime continuum, and the unification of conservation of mass and conservation of energy through E = mc².
 
-In Part II, Einstein transitions to General Relativity, replacing Newton’s mechanical attraction with the geometric curvature of four-dimensional spacetime caused by mass and energy. The famous thought experiments of the accelerating elevator and gravity bending light beams are articulated in crystal clarity.
+In Part II (The General Theory of Relativity), Einstein shows why inertial reference frames should not hold an unexplained monopoly in physics. Using the equivalence of gravitational and inertial mass—illustrated by an observer inside a windowless chest being accelerated smoothly through empty space—he demonstrates that light rays must curve across a gravitational field, clocks must tick more slowly near massive bodies, and Euclidean geometry breaks down on a rotating disk or in curved spacetime.
 
-Part III concludes with reflections on the universe as a whole, introducing relativistic cosmology and the geometry of finite yet unbounded space.`,
+Part III (Considerations on the Universe as a Whole) explores the cosmological difficulties of an infinite Newtonian universe and introduces a finite yet unbounded spherical three-dimensional spatial geometry, while the appendices provide an elementary algebraic derivation of the Lorentz transformation and review early empirical confirmations including Mercury’s perihelion shift and the 1919 solar-eclipse starlight deflection.`,
   },
   {
     id: 'book-4',
@@ -219,14 +219,12 @@ Part III concludes with reflections on the universe as a whole, introducing rela
       iaDetailsUrl: 'https://www.gutenberg.org/ebooks/46036',
       archiveName: 'Project Gutenberg',
     },
-    content: `Published in Venice in March 1610, Sidereus Nuncius (The Starry Messenger) was the first published book of astronomical observations made with a telescope. After grinding his own convex and concave lenses to achieve roughly 20x magnification, Galileo turned his spyglass skyward.
+    content: `Published in Venice in March 1610 and selling out its initial press run of 550 copies within days, Sidereus Nuncius (The Starry Messenger) was the first scientific treatise in history based on observations made through a telescope. After hearing in mid-1609 of a Dutch spyglass invention, Galileo Galilei worked out the optical geometry of a plano-convex objective lens paired with a plano-concave eyepiece, ground his own glass lenses in Padua, and built an instrument with roughly twentyfold linear magnification (four hundredfold area magnification).
 
-He announced three epochal discoveries:
-1. The Moon is not a smooth, crystalline Aristotelian sphere, but rugged, scarred with deep craters and towering mountain ranges whose heights Galileo measured using shadow trigonometry.
-2. The nebulous glow of the Milky Way is in reality an immense congregation of countless individual stars invisible to the unaided eye.
-3. Four bodies orbit the planet Jupiter. Galileo called them the Medicean stars; we now know them as Io, Europa, Ganymede and Callisto. They showed that not everything in the heavens circles the Earth.
-
-The book did not prove the Copernican system on its own; Galileo’s later observation of the phases of Venus was stronger evidence. But it made the telescope a scientific instrument and challenged the old picture of perfect, unchanging heavens. The free edition linked here is Edward Stafford Carlos’s 1880 English translation, The Sidereal Messenger.`,
+Turning this perspicillum toward the heavens during the autumn and winter of 1609–1610, Galileo recorded three revolutionary empirical findings:
+- **Lunar topography and mountain heights:** Contrary to the Aristotelian doctrine that celestial bodies were perfectly smooth, unblemished spheres of quintessential matter, Galileo observed that the lunar terminator—the boundary dividing sunlit and shadowed hemispheres—was jagged and uneven. Tracking isolated bright peaks catching sunlight inside the dark hemisphere and applying Euclidean geometry to the distance from the terminator, he calculated that lunar mountains rose more than four miles above surrounding plains, higher than the Alps known on Earth.
+- **Resolution of the Milky Way and nebulous clusters:** Galileo showed that planets magnified into smooth little disks whereas fixed stars remained point-like bursts of light, and that the pale band of the Milky Way as well as “nebulous” star clusters in Orion, Cancer (Praesepe), and the Pleiades resolved into dense multitudes of faint stars unseen by the naked eye.
+- **The four Galilean moons of Jupiter:** Beginning on the evening of 7 January 1610 and continuing through 2 March, Galileo kept a dated, hour-by-hour visual log of four small star-like bodies aligned along the ecliptic on either side of Jupiter. Watching them swap sides, disappear behind the planet, and vary in brightness, he proved they were four satellites revolving around Jupiter—removing a major objection to Copernican heliocentrism by showing that a moving planet could retain moons of its own.`,
   },
   {
     id: 'book-5',
@@ -263,13 +261,13 @@ The book did not prove the Copernican system on its own; Galileo’s later obser
       downloadEpubUrl: 'https://archive.org/download/bub_gb_UhgPAAAAIAAJ/bub_gb_UhgPAAAAIAAJ.epub',
       iaDetailsUrl: 'https://archive.org/details/bub_gb_UhgPAAAAIAAJ',
     },
-    content: `Compiled around 300 BCE in Alexandria, Euclid’s Elements is often said to be one of the most frequently printed books after the Bible. It made the deductive method, proving each result from stated assumptions, the model for mathematics.
+    content: `Compiled around 300 BCE in Alexandria, Egypt, Euclid’s Elements (Stoicheia) synthesized and organized three centuries of Greek geometry, proportion theory, and number theory—including the discoveries of Pythagoras, Hippocrates of Chios, Eudoxus of Cnidus, and Theaetetus—into a single axiomatic edifice of thirteen books and 465 propositions.
 
-Starting from just five fundamental postulates (such as the famous Parallel Postulate) and five common notions, Euclid systematically built 465 propositions with watertight geometric proofs.
+Its enduring breakthrough was architectural: Euclid demonstrated how an entire mathematical discipline can be constructed from a minimal list of explicit starting definitions, five geometric postulates (characterizing what can be drawn with an unmarked straightedge and a collapsing compass, culminating in the famous Fifth or Parallel Postulate), and five common notions of equality. Every proposition that follows is proved using only previously established propositions and those initial axioms, avoiding circular reasoning.
 
-Beyond plane and solid geometry, Books VII to IX develop number theory, including the Euclidean algorithm for greatest common divisors and the celebrated proof that there are infinitely many prime numbers. The free edition linked here is Volume I of Thomas Heath’s 1908 translation, which covers Books I and II with Heath’s long introduction.
+Book I builds plane triangle and parallelogram geometry from constructing an equilateral triangle (Proposition 1) up to Euclid’s celebrated bridal-chair area proof of the Pythagorean theorem (Proposition 47) and its converse (Proposition 48). Book II develops “geometric algebra,” proving distributive and quadratic area identities without symbolic notation. Later books in the full treatise cover circle chords and tangents (Books III–IV), Eudoxus’s rigorous theory of proportions capable of handling irrational magnitudes (Books V–VI), elementary number theory including the Euclidean GCD algorithm and the infinitude of prime numbers (Books VII–IX), a classification of quadratic irrational lines (Book X), and three-dimensional solid geometry culminating in the proof that exactly five regular Platonic solids exist (Books XI–XIII).
 
-Philosophers, scientists, and statesmen — including Spinoza, Newton, Abraham Lincoln, and Bertrand Russell — credited Euclid with teaching them how to construct rigorous, irrefutable logical arguments.`,
+The edition linked here is Volume I of Sir Thomas L. Heath’s monumental 1908 Cambridge commentary, containing Books I and II alongside an exhaustive historical introduction on Greek manuscripts, Arabic translations by Al-Hajjaj and Ishaq ibn Hunayn, and two millennia of attempts to prove the parallel postulate.`,
   },
   {
     id: 'book-6',
@@ -307,13 +305,13 @@ Philosophers, scientists, and statesmen — including Spinoza, Newton, Abraham L
       downloadEpubUrl: 'https://archive.org/download/chemicalhistoryo00faraiala/chemicalhistoryo00faraiala.epub',
       iaDetailsUrl: 'https://archive.org/details/chemicalhistoryo00faraiala',
     },
-    content: `First delivered in 1848 as part of the Christmas Lectures for young people at the Royal Institution of Great Britain, Michael Faraday’s The Chemical History of a Candle remains one of the finest introductions to scientific pedagogy ever produced.
+    content: `Delivered at the Royal Institution of Great Britain during the Christmas season of 1860–1861 and transcribed shorthand by chemist William Crookes for publication in 1861, Michael Faraday’s six juvenile lectures on The Chemical History of a Candle show one of history’s greatest experimentalists teaching foundational chemistry and physics through a single household object.
 
-"There is not a law under which any part of this universe is governed," declared Faraday, "which does not come into play and is not touched upon in these phenomena."
+Faraday begins Lecture I with candle manufacturing—tallow, stearin, spermaceti, and paraffin wax—and asks a deceptively simple fluid-mechanics question: how does solid fuel reach the flame, and why does the molten wax form a neat horizontal cup around the base of the wick rather than running down the outside? Using table-salt brine and camphor demonstrations, he shows how upward warm air convection currents cool the outer rim of the candle while capillary attraction draws liquid wax up the braided cotton fibres into the hot zone of vaporization.
 
-Through a sequence of live chemical demonstrations, Faraday showed how capillary action draws wax up the wick, how vaporized hydrocarbons ignite inside the luminous zone, how water vapor and carbon dioxide are produced, and how breathing is a slow form of the same chemistry that happens in the flame.
+In Lectures II through V, Faraday probes the internal structure of the flame itself. Inserting a glass tube into the dark inner core above the wick, he siphons off unburned wax vapour and re-ignites it at the far end; holding a cold spoon or potassium test tube above the flame, he condenses liquid water and uses a voltaic pile and hot iron filings to decompose that water into flammable hydrogen gas and combustion-supporting oxygen. He reveals that the bright yellow light of a candle comes not from burning gas alone, but from incandescent solid carbon soot particles heated to white heat before oxidizing at the outer air boundary.
 
-Faraday’s clarity, infectious enthusiasm, and insistence on direct experimental proof make this classic an indispensable model for contemporary science communicators.`,
+In the sixth and final lecture, Faraday tests the invisible carbonic acid gas (CO₂) produced by the candle with limewater, weighs the atmosphere to explain hot-air buoyancy, and demonstrates that human and animal respiration is a slow, flameless chemical combustion consuming oxygen and exhaling carbon dioxide that green plants subsequently recycle in sunlight.`,
   },
   {
     id: 'book-7',
@@ -351,13 +349,12 @@ Faraday’s clarity, infectious enthusiasm, and insistence on direct experimenta
       downloadEpubUrl: 'https://archive.org/download/dialoguesconcern00galiuoft/dialoguesconcern00galiuoft.epub',
       iaDetailsUrl: 'https://archive.org/details/dialoguesconcern00galiuoft',
     },
-    content: `Published covertly in Leiden in 1638 while Galileo was living under house arrest by the Inquisition, the Discorsi e dimostrazioni matematiche intorno a due nuove scienze is the foundational treatise of modern kinematics and structural engineering.
+    content: `Smuggled out of Italy in manuscript while an elderly, blind Galileo Galilei lived under house arrest at Arcetri and printed by Louis Elzevir in Leiden in 1638, the Discorsi e dimostrazioni matematiche intorno a due nuove scienze (Dialogues Concerning Two New Sciences) is the crowning scientific achievement of Galileo’s career—looking back across forty years of mechanical experiments initiated during his professorship in Padua.
 
-Written as an engaging philosophical dialogue between Salviati (Galileo’s voice of reason), Sagredo (the educated gentleman), and Simplicio (the traditional Aristotelian), the work treats two distinct fields:
-1. The resistance of solid bodies to fracture (strength of materials, scaling laws, and why giant animals cannot maintain bone proportions of small creatures).
-2. The science of motion (kinematics): demonstrating that freely falling bodies accelerate uniformly regardless of mass, formulating the distance law (d ∝ t²), and proving that projectile motion combines uniform horizontal velocity with accelerated vertical fall to trace a parabola.
+Cast as a four-day conversation in Venice among three returning interlocutors from his earlier 1632 cosmological dialogue—Salviati (speaking for Galileo), Sagredo (an acute, open-minded layman), and Simplicio (defender of traditional Peripatetic scholasticism)—the work establishes two quantitative disciplines from scratch:
 
-This book replaced qualitative Aristotelian physics with quantitative, mathematically described physical laws, directly preparing the ground for Isaac Newton.`,
+- **The First New Science (Days I and II — Strength of Materials and Scaling):** Inspired by shipwrights at the Venetian Arsenal who noticed that large warships needed disproportionate scaffolding on dry land lest they crack under their own weight, Galileo analyses cantilever beam bending and tensile fracture. He formulates the **square-cube scaling law**: when any beam, machine, tree, or animal is scaled up linearly by a factor L, its cross-sectional load-bearing area grows as L² while its volume and gravitational weight grow as L³—explaining why a giant animal must have disproportionately thick, stout bones or else live buoyant in water like a whale. Day I also includes landmark analyses of infinity (matching natural numbers one-to-one with their squares), terminal velocity in fluids, pendulum isochronism, musical string harmonics, and an early lantern-shutter experiment to test whether light travels at a finite speed.
+- **The Second New Science (Days III and IV — Kinematics and Projectile Motion):** Switching to a formal Latin treatise within the dialogue, Galileo defines uniform acceleration (where equal increments of speed are acquired in equal intervals of time), proves the mean-speed theorem and the odd-numbers law (1, 3, 5, 7...) by rolling bronze balls down grooved inclined planes timed with a water clock, establishes that distance fallen grows with the square of elapsed time (d ∝ t²), and proves in Day IV by superposing horizontal inertia and vertical gravitational acceleration that any projectile fired in a vacuum traces a geometric parabola.`,
   },
   {
     id: 'book-8',
@@ -394,11 +391,13 @@ This book replaced qualitative Aristotelian physics with quantitative, mathemati
       downloadEpubUrl: 'https://archive.org/download/shorthistoryofas00berruoft/shorthistoryofas00berruoft.epub',
       iaDetailsUrl: 'https://archive.org/details/shorthistoryofas00berruoft',
     },
-    content: `Published by Cambridge University Fellow Arthur Berry in 1898, A Short History of Astronomy from the Earliest Times Through the Nineteenth Century stands as a classic among historical science chronicles.
+    content: `Published in London in 1898 as part of the University Extension Manuals by Arthur Berry, Fellow and Assistant Tutor of King’s College, Cambridge, A Short History of Astronomy provides a lucid, mathematically informed narrative of how humanity’s model of the heavens evolved from antiquity to the close of the nineteenth century.
 
-Berry carefully documents the evolution of astronomical understanding: the sky-mapping of Egyptian and Babylonian priests; the geometric planetary epicycles of Hipparchus and Ptolemy; the crucial preservation and mathematical expansion of astronomy in the Islamic Golden Age by al-Battani and al-Sufi; through to Copernicus, Tycho Brahe, Johannes Kepler, Galileo, Newton, William Herschel, and Laplace.
+Berry’s method is explicitly diagnostic: at every historical stage he asks what observational facts astronomers actually possessed, how their geometric or dynamical hypotheses accounted for those facts, and which stubborn discrepancies eventually forced a replacement of the model. The early chapters trace primitive calendar-keeping, the spherical Earth and homocentric crystal spheres of Eudoxus and Aristotle, Aristarchus of Samos’s early trigonometric estimates of lunar and solar distances, Hipparchus’s discovery of the precession of the equinoxes, and Claudius Ptolemy’s synthesis of eccentrics, deferents, and epicycles in the *Almagest*.
 
-The work concludes with the dawn of astronomical spectroscopy and astrophotography, showing how astronomers shifted from merely cataloging celestial coordinates to analyzing the chemical composition and temperature of distant stars.`,
+After surveying medieval astronomical tables and observatory instruments developed in Baghdad, Damascus, Cairo, Samarkand, and Moorish Spain—including Al-Battani, Ibn Yunus, Nasir al-Din al-Tusi, and Ulugh Beg—Berry devotes the heart of the volume to the sixteenth- and seventeenth-century transformation: Nicolaus Copernicus’s *De revolutionibus* (1543), Tycho Brahe’s sub-arcminute mural quadrant measurements on Hven, Johannes Kepler’s arduous war on the orbit of Mars that yielded his three planetary laws, Galileo’s telescopic discoveries, and Isaac Newton’s gravitational synthesis.
+
+The later chapters follow eighteenth-century analytical mechanics (Euler, Clairaut, Lagrange, Laplace) and the great nineteenth-century expansion into stellar and physical astronomy led by William, Caroline, and John Herschel, Friedrich Wilhelm Bessel, and the pioneers of dry-plate astrophotography and solar and stellar spectroscopy.`,
   },
   {
     id: 'book-9',
@@ -435,14 +434,14 @@ The work concludes with the dawn of astronomical spectroscopy and astrophotograp
       downloadEpubUrl: 'https://archive.org/download/scienceandhypoth00poinuoft/scienceandhypoth00poinuoft.epub',
       iaDetailsUrl: 'https://archive.org/details/scienceandhypoth00poinuoft',
     },
-    content: `Published in Paris in 1902, Science and Hypothesis (La Science et l’Hypothèse) asks how much of science is discovered in nature and how much depends on the concepts we choose to organize experience. The young Albert Einstein read it with friends in his “Olympia Academy” reading group in Bern, a few years before his 1905 papers.
+    content: `Published in Paris in 1902 by France’s foremost mathematician and theoretical physicist Henri Poincaré (and translated into English in 1905 with a preface by Joseph Larmor), Science and Hypothesis (La Science et l’Hypothèse) is one of the founding texts of the modern philosophy of science—a book studied intensely by the young Albert Einstein, Maurice Solovine, and Conrad Habicht in their Bern “Olympia Academy” reading circle just before Einstein’s 1905 miracle year.
 
-Poincaré works through four domains, number and magnitude, space, force, and nature, and asks of each:
-- Are mathematical truths experimental facts, logical consequences or something else?
-- Do the non-Euclidean geometries of Lobachevsky and Riemann show that the geometry of physical space is a convention, chosen because it is convenient?
-- Which principles of mechanics are definitions in disguise, and which can experiment test?
+Poincaré opens with a sharp epistemological puzzle: if mathematics were purely deductive tautology—merely restating in different words what was already contained in its definitions—how could mathematics ever generate genuinely new knowledge? And if physical theories rely on hypotheses that go beyond raw data, why is scientific physics not as fragile and arbitrary as metaphysics?
 
-His answer rejects both naive certainty and the idea that science is arbitrary. Evidence constrains theories, but scientists still choose definitions, models and mathematical structures, judged by consistency, usefulness and contact with observation. That view, known as conventionalism, is still debated in the philosophy of science.`,
+He resolves this across four parts:
+- **Part I (Number and Magnitude):** Analyses proof by recurrence (mathematical induction), arguing that induction is the creative core of arithmetic because it condenses an infinite cascade of syllogisms into a single mental principle, and traces how the mathematical continuum was constructed to resolve physical measurement paradoxes.
+- **Part II (Space):** Examines the non-Euclidean geometries of Lobachevsky (hyperbolic) and Riemann (elliptic) and gives a famous dictionary showing that every theorem of Lobachevskian geometry can be translated into an ordinary Euclidean theorem without contradiction. Poincaré argues for **geometric conventionalism**: geometric axioms are neither synthetic a priori truths (as Kant held) nor simple empirical facts, but disguised conventions guided by experience and chosen because Euclidean geometry is the simplest framework for rigid bodies.
+- **Part III (Force) and Part IV (Nature):** Scrutinizes Newton’s laws of motion, conservation of energy, thermodynamics, the role of probability, and the crisis of late-nineteenth-century optics and Hendrik Lorentz’s electrodynamics—distinguishing verifiable empirical generalizations from coordinate conventions and dispensable mechanical metaphors.`,
   },
   {
     id: 'book-10',
@@ -480,13 +479,14 @@ His answer rejects both naive certainty and the idea that science is arbitrary. 
       iaDetailsUrl: 'https://www.gutenberg.org/ebooks/2300',
       archiveName: 'Project Gutenberg',
     },
-    content: `Published twelve years after Origin of Species, The Descent of Man, and Selection in Relation to Sex directly confronted the question Darwin had previously avoided: does humanity share common ancestry with other primates?
+    content: `Published in London in 1871—twelve years after On the Origin of Species—Charles Darwin’s The Descent of Man, and Selection in Relation to Sex fulfilled his earlier promise that “light will be thrown on the origin of man and his history.” Encouraged by the comparative anatomical work of Thomas Henry Huxley, Ernst Haeckel, and Carl Vogt, Darwin assembled a vast body of evidence placing Homo sapiens firmly inside the evolutionary tree of life.
 
-Darwin mobilized evidence from comparative embryology, rudimentary/vestigial organs, comparative physiology, and mental faculties to demonstrate that Homo sapiens descended from an ancestral primate branch.
+In Part I, Darwin marshals three independent lines of physical evidence for human descent from an ancient primate progenitor:
+- **Homologous anatomical structure and communicable diseases:** Sharing the exact same skeletal architecture, visceral layout, and susceptibility to parasites and infections with other mammals and anthropoid apes.
+- **Embryological development:** Showing that the early human embryo passes through developmental stages featuring gill arches, a tail-like coccyx projection, and circulatory patterns indistinguishable from those of other vertebrates.
+- **Rudimentary (vestigial) organs:** Documenting reduced muscles of the external ear, wisdom teeth, the vermiform appendix, body hair, and the nictitating membrane (plica semilunaris) in the corner of the eye that serve no full mechanical function in humans except as inherited traces of ancestral forms. Darwin then argues in chapters III to V that human intelligence, tool use, curiosity, communication, and social sympathy differ from the cognitive capacities of higher social animals in degree rather than in fundamental kind, and predicts on biogeographical grounds (since gorillas and chimpanzees inhabit Africa) that the earliest human ancestors would likely be found in Africa.
 
-Crucially, the book developed in full Darwin’s second evolutionary mechanism, sexual selection, which he had only sketched in the Origin: explaining physical ornamentation, vocal courtship, and behavioral dimorphism across species that could not be explained by natural survival pressure alone.
-
-Darwin also discussed how sympathy and cooperation could evolve in social animals. Modern readers should know that the book also contains Victorian views on race and sex that science has since rejected.`,
+Parts II and III (comprising more than half the work) develop Darwin’s theory of **sexual selection**—explaining why traits that actually hinder individual survival, such as the peacock’s heavy train, the Argus pheasant’s ocelli, or the stag’s antlers, evolve because they confer an advantage in male-male competition or female mate choice. Modern readers should note critically that alongside these enduring biological breakthroughs, Darwin’s nineteenth-century chapters on human racial differences and gender hierarchy repeat Victorian colonial and patriarchal prejudices that twentieth- and twenty-first-century population genetics and anthropology have thoroughly refuted.`,
   },
   {
     id: 'book-11',
@@ -524,13 +524,13 @@ Darwin also discussed how sympathy and cooperation could evolve in social animal
       iaDetailsUrl: 'https://www.gutenberg.org/ebooks/33504',
       archiveName: 'Project Gutenberg',
     },
-    content: `Published in London in 1704, Opticks represents Isaac Newton at his most brilliant experimental peak. In contrast to the heavy geometric Latin of the Principia, Opticks was composed in clear vernacular English, presenting repeatable laboratory procedures.
+    content: `Published in London in 1704 (and expanded through the fourth edition of 1730 reproduced here), Isaac Newton’s Opticks: Or, A Treatise of the Reflections, Refractions, Inflections and Colours of Light became the eighteenth century’s supreme model of experimental laboratory physics. Whereas the *Principia* was written in austere Latin and deductive Euclidean geometry for mathematical specialists, Newton composed *Opticks* in lucid English around a sequence of concrete, reproducible optical experiments.
 
-Through his celebrated experimentum crucis with glass prisms in a darkened room, Newton proved that white sunlight is not a homogeneous fundamental entity, but a composite blend of all colors of the rainbow, each possessing its own characteristic angle of refrangibility.
+In Book I, Newton overthrows the two-thousand-year-old Aristotelian and Cartesian doctrine that pure white sunlight is homogeneous and that glass prisms or surfaces somehow stain or modify white light to manufacture colour. Admitting a narrow beam of sunlight through a small shutter hole into a darkened room and passing it through a triangular glass prism, Newton observed an elongated spectrum five times longer than it was wide. In his celebrated *experimentum crucis* (crucial experiment), he isolated a single narrow coloured ray through an aperture in a wooden board and passed it through a second prism: the isolated red or violet ray bent at its exact characteristic index of refraction ("degree of refrangibility") without splitting into any further colours, whereas recombining all the separated spectral rays with a converging lens restored white light.
 
-Newton explained why lenses produce coloured fringes (chromatic aberration), which led him to build a reflecting telescope with a curved mirror, a design still used by amateur astronomers.
+In Part II of Book I, Newton applies this dispersion law to explain both primary and secondary rainbows and shows why single-element glass telescope objectives inevitably suffer from chromatic aberration—motivating his invention and construction of the Newtonian reflecting telescope using a polished concave speculum-metal mirror.
 
-The concluding "Queries" are open questions in which Newton speculated about the nature of light, heat, chemical attraction and the forces between particles. His particle view of light differs from the modern photon, but the Queries show a great experimenter thinking aloud.`,
+Book II measures the periodic concentric coloured interference rings formed in a thin air film pressed between a convex lens and a flat glass plate (now called **Newton’s rings**), tabulating film thicknesses to a fraction of a hundred-thousandth of an inch and introducing periodic “fits of easy reflection and easy transmission.” Book III examines diffraction ("inflection") fringes around hair and knife edges, and concludes with Newton’s famous **31 Queries**—bold speculative essays on double refraction (polarization) in Iceland spar, short-range chemical and atomic forces, heat, and the particulate structure of matter.`,
   },
   {
     id: 'book-12',
@@ -567,14 +567,12 @@ The concluding "Queries" are open questions in which Newton speculated about the
       downloadEpubUrl: 'https://archive.org/download/theprinciplesofp01jameuoft/theprinciplesofp01jameuoft.epub',
       iaDetailsUrl: 'https://archive.org/details/theprinciplesofp01jameuoft',
     },
-    content: `Taking twelve years to complete and published in 1890, William James’s The Principles of Psychology established scientific psychology in the English-speaking world. Bridging empirical physiology and philosophical introspection, James treated mind and brain as an inseparable biological evolutionary system.
+    content: `Completed in 1890 after twelve years of labour by Harvard physician, physiologist, and philosopher William James, The Principles of Psychology (here Volume I of the original two-volume work) established experimental and functional psychology in the English-speaking world. Trained in anatomy and medicine under Jeffries Wyman and Louis Agassiz and deeply influenced by Darwinian biology and German psychophysics (Helmholtz, Wundt), James insisted that human consciousness must be studied as an evolved biological organ whose primary function is guiding adaptive action in a complex environment.
 
-It introduced concepts that became cornerstones of modern cognitive science:
-- The "Stream of Thought / Consciousness": mental life is not discrete static ideas linked like beads, but continuous, ever-flowing, and constantly modified by prior context.
-- Habit: James described the nervous system as “plastic”, shaped by repeated use, an early form of an idea central to neuroscience today.
-- The James-Lange Theory of Emotion: emotional feelings arise from physiological bodily changes in response to stimuli ("we feel sorry because we cry, angry because we strike").
-
-James’s vivid prose and respect for lived experience keep the book readable, even where its physiology is out of date.`,
+Volume I opens with chapters on the scope of psychology and the neuroanatomy of the cerebral hemispheres before delivering four of the most influential chapters in cognitive science:
+- **Chapter IV (Habit):** Treats habit formation as a physical property of nervous tissue—what modern neuroscience calls **neuroplasticity**. Just as a sheet of paper once folded creases more easily along the same line, nerve currents leave structural pathways in the brain that automate routine skills and free higher conscious attention for novel problems.
+- **Chapter IX (The Stream of Thought):** Rejects John Locke and David Hume’s atomistic “empiricist” claim that experience is built out of discrete, static elementary sensations glued together by association. James shows that consciousness is personal, continuously changing, sensibly continuous like a flowing river ("the stream of consciousness"), and selective—complete with “transitive” feelings of relation and a surrounding halo or “fringe” of context.
+- **Chapter XI (Attention) and Chapter XVI (Memory):** Provides the classic definition of selective focal attention ("the taking possession by the mind, in clear and vivid form, of one out of what seem several simultaneously possible objects or trains of thought") and distinguishes primary (short-term working) memory from secondary (long-term consolidated) memory, explaining why elaborative associative encoding beats rote repetition.`,
   },
   {
     id: 'book-13',
@@ -611,13 +609,13 @@ James’s vivid prose and respect for lived experience keep the book readable, e
       iaDetailsUrl: 'https://www.gutenberg.org/ebooks/41568',
       archiveName: 'Project Gutenberg',
     },
-    content: `Written in 1911 by Alfred North Whitehead — co-author with Bertrand Russell of the monumental Principia Mathematica — this gem was designed not to drill routine formulas, but to explain what mathematics is truly about and why it is the indispensable engine of natural science.
+    content: `Published in 1911 for the Home University Library of Modern Knowledge right as Alfred North Whitehead and Bertrand Russell were completing *Principia Mathematica*, An Introduction to Mathematics was written to cure a chronic defect in science education: students are drilled for years in mechanical algebraic manipulation without ever being shown the grand conceptual purpose of the ideas they are using.
 
-Whitehead demystifies abstract notation, variables, trigonometric periodicity, imaginary numbers (√-1), and differential calculus.
-
-He famously reflected on the cognitive power of mathematical symbolism: "Civilization advances by extending the number of important operations which we can perform without thinking about them. Operations of thought are like cavalry charges in a battle — they are strictly limited in number, they require fresh horses, and must only be made at decisive moments."
-
-A timeless, lucid orientation into the mathematical mindset for programmers, physicists, and curious thinkers.`,
+Whitehead strips away technical pedantry to focus on the few foundational abstractions that give mathematics its power over nature:
+- **Abstraction and the variable:** Why stepping back from concrete apples or stones to the arbitrary symbol x or y allows one single line of algebraic reasoning to hold simultaneously across economics, mechanics, and geometry.
+- **The cognitive ergonomics of good notation:** Comparing Roman numerals with Indo-Arabic positional notation and algebraic symbols, Whitehead explains how well-chosen notation relieves the conscious mind of mechanical burden so human attention can focus on deeper structural relationships.
+- **Generalization of number and coordinate geometry:** Tracing how the requirements of algebraic closure forced mathematicians to expand from natural counting numbers to negative numbers, fractions, irrationals, and two-dimensional complex numbers (a + bi), and how René Descartes’s coordinate axes unified algebra and geometry by turning curves into equations and equations into geometric loci.
+- **Periodicity, trigonometry, and differential calculus:** Showing how periodic functions and Fourier harmonic analysis model oscillating waves, tides, alternating electric currents, and planetary orbits, before concluding with a crystal-clear exposition of limits, rates of change, and the differential calculus of Newton and Leibniz.`,
   },
   {
     id: 'book-14',
@@ -655,13 +653,19 @@ A timeless, lucid orientation into the mathematical mindset for programmers, phy
       downloadEpubUrl: 'https://archive.org/download/expressionofemot1872darw/expressionofemot1872darw.epub',
       iaDetailsUrl: 'https://archive.org/details/expressionofemot1872darw',
     },
-    content: `Published in 1872, The Expression of the Emotions in Man and Animals was one of the first scientific books to use photographs as empirical evidence. Darwin investigated whether emotional facial expressions (fear, rage, grief, joy, disgust) are arbitrary cultural conventions or biological, universal evolutionary traits.
+    content: `Originally intended as a single chapter inside *The Descent of Man* before growing into a standalone 1872 monograph, Charles Darwin’s The Expression of the Emotions in Man and Animals founded evolutionary ethology, nonverbal communication research, and comparative affective neuroscience.
 
-By surveying missionaries and travelers across diverse human cultures, observing infants, studying psychiatric patients, and comparing human expressions with primates, dogs, and cats, Darwin argued that several basic expressions are shared across cultures and have evolutionary roots.
+At the time, anatomist Sir Charles Bell had argued in *Anatomy and Philosophy of Expression* that human facial muscles were specially created exclusively to express human spiritual sentiments. Darwin dismantled that claim by showing functional and anatomical continuity between human facial expressions (grief, weeping, laughter, snarling anger, disgust, fear, surprise, and blushing) and the visceral and muscular actions of dogs, cats, horses, and non-human primates.
 
-He formulated three core explanatory principles: Serviceable Associated Habits, Antithesis, and the Direct Action of the Excited Nervous System.
+To gather cross-cultural and physiological data, Darwin combined six innovative empirical methods:
+1. Detailed developmental observations of newborn infants (including his firstborn son William Erasmus Darwin) before they could learn expressions by social imitation.
+2. Clinical reports from psychiatrist James Crichton-Browne on emotional expression in patients at the West Riding Lunatic Asylum.
+3. Experiments showing galvanized electrical photographs of facial muscle contractions produced by French neurologist Guillaume-Benjamin Duchenne de Boulogne to blind observers to see which emotions they recognized.
+4. Studying classical sculpture and painting to test whether artistic conventions exaggerated real muscular anatomy.
+5. Direct behavioural observation of domestic and zoo animals (such as hair erection, ear flattening, and teeth baring).
+6. A 16-question cross-cultural survey distributed in 1867 to thirty-six observers and missionaries across Africa, Asia, Australia, and the Americas to test whether isolated human populations displayed and recognized the same core facial movements.
 
-In the 20th century the psychologist Paul Ekman built on Darwin’s idea of universal expressions. Researchers still debate how universal facial expressions really are, which makes the book a lively starting point rather than the last word.`,
+Produced using Oscar Rejlander’s heliotype photographic plates, it became one of the earliest scientific treatises in publishing history to incorporate mechanical photographic reproductions as primary biological evidence.`,
   },
   {
     id: 'book-15',
@@ -698,11 +702,11 @@ In the 20th century the psychologist Paul Ekman built on Darwin’s idea of univ
       downloadEpubUrl: 'https://archive.org/download/astronomyforamat00flamrich/astronomyforamat00flamrich.epub',
       iaDetailsUrl: 'https://archive.org/details/astronomyforamat00flamrich',
     },
-    content: `French astronomer Camille Flammarion was one of the best-known popularizers of astronomy of the late 19th and early 20th centuries. Astronomy for Amateurs (translated by Frances A. Welby) was crafted to awaken a love for the celestial vault in every reader.
+    content: `Written by French astronomer, observatory founder at Juvisy-sur-Orge, and founder of the Société Astronomique de France Camille Flammarion (1842–1925) and published in Frances A. Welby’s authorized English translation in 1904, Astronomy for Amateurs ( originally *L’Astronomie des Dames*) was designed to turn passive readers into active observers of the night sky.
 
-Flammarion guides the observer through seasonal night skies, teaching how to recognize Ursa Major, the North Star, Orion and other landmarks with the naked eye or a small instrument.
+Flammarion begins with an invitation to contemplation and observation, explaining how Earth’s diurnal rotation and annual orbital revolution create the shifting canopy of the constellations. Step by step, he teaches the reader to orient by Ursa Major (the Great Bear) and Polaris, trace the zodiacal belt along the ecliptic, and identify first-magnitude stars and coloured binary systems across the northern and equatorial skies.
 
-He describes the changing phases and craters of the Moon, the rings of Saturn, the cloud belts of Jupiter and meteor showers. Flammarion’s poetic reverence for cosmic scale makes this handbook a beloved classic of astronomical literature.`,
+Moving inward to the Solar System, Flammarion explains the spectroscopy and sunspot cycles of the Sun, the phases, volcanic ring-mountains, and rilles of the Moon, and the telescopic appearance of Mercury, Venus, Mars, Jupiter, Saturn, Uranus, and Neptune, followed by chapters on periodic comets, shooting stars (meteoroids), and variable and multiple stars. While Flammarion’s romantic enthusiasm for the plurality of inhabited worlds—particularly his optimistic interpretation of Martian surface changes—belongs to pre-spacecraft Victorian and Belle Époque astronomy, his visual observing guidance and geometric explanations of celestial motions remain an inspiring gateway to practical skywatching.`,
   },
 ];
 
@@ -711,7 +715,7 @@ const GUTENBERG_BOOKS: ScienceBook[] = GUTENBERG_BOOK_SPECS.map((book, index) =>
   title: book.title,
   slug: book.slug,
   excerpt: book.excerpt,
-  content: `${book.overview}\n\n## About this free edition\n\nThis catalog record links to Project Gutenberg’s public-domain edition. Historical science books are valuable primary sources, but older claims should be compared with current evidence before being treated as modern scientific guidance.`,
+  content: book.overview,
   featuredImage: BOOK_COVERS[book.slug] ?? `https://www.gutenberg.org/cache/epub/${book.ebookId}/pg${book.ebookId}.cover.medium.jpg`,
   thumbnail: BOOK_COVERS[book.slug] ?? `https://www.gutenberg.org/cache/epub/${book.ebookId}/pg${book.ebookId}.cover.medium.jpg`,
   category: {

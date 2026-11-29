@@ -23,8 +23,8 @@ const geistMono = Geist_Mono({
 });
 
 // Say what the site offers in the title: search engines and AI answers match it against
-// queries like "best science articles" and "free science books".
-const HOME_TITLE = `${SITE_NAME}: Science Articles & Free Science Books`;
+// queries for science explainers, research analysis, and interactive learning.
+const HOME_TITLE = `${SITE_NAME}: Science Articles, Research & Explainers`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

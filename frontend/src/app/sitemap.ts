@@ -23,13 +23,6 @@ const STATIC_ROUTES = [
   '/learn',
   '/tools',
   '/editorial-policy',
-  '/sources',
-  '/contact',
-  '/privacy',
-  '/cookies',
-  '/terms',
-  '/affiliate-disclosure',
-  '/sitemap',
   '/authors/sciencehub-editorial-team',
 ];
 

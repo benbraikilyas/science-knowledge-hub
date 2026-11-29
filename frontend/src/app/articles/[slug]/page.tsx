@@ -16,7 +16,7 @@ import StructuredData from '@/components/StructuredData';
 import BookGuideSections from '@/components/BookGuideSections';
 import { getBookGuide } from '@/lib/book-guides';
 import { getArticleFaqs, getArticleTakeaways, resolveTagHref } from '@/lib/article-aeo';
-import { Clock, ArrowLeft, BookOpen, Download, FileText, Smartphone, ExternalLink, ShieldCheck, Lightbulb, CircleHelp } from 'lucide-react';
+import { Clock, ArrowLeft, BookOpen, FileText, Smartphone, ExternalLink, ShieldCheck, Lightbulb, CircleHelp } from 'lucide-react';
 
 interface ArticleDetailProps {
   params: Promise<{ slug: string }>;
@@ -94,7 +94,7 @@ export async function generateMetadata({ params }: ArticleDetailProps) {
     : undefined;
   const bookTitle = bookAuthor && `${article.title} by ${bookAuthor}`;
   const seoHeadline = bookTitle
-    ? (`${bookTitle}: Read Free Online`.length <= 60 ? `${bookTitle}: Read Free Online` : bookTitle)
+    ? (`${bookTitle}: Study Guide`.length <= 60 ? `${bookTitle}: Study Guide` : bookTitle)
     : headline;
   return {
     title: pageTitle(SEO_TITLES[slug] ?? seoHeadline, SITE_NAME),
@@ -359,97 +359,7 @@ export default async function ArticleDetailPage({ params }: ArticleDetailProps) 
         </div>
       )}
 
-      {/* Book Actions & Free Download Hub (Only for Books) */}
-      {isBook && bookDetails && (
-        <div className="mx-auto max-w-4xl px-4 pt-10 sm:px-6">
-          <div className="relative overflow-hidden rounded-3xl border border-gold-500/30 bg-gradient-to-br from-gold-500/10 via-[var(--bg-card)] to-[var(--bg-primary)] p-6 sm:p-8 backdrop-blur-xl shadow-2xl">
-            <div className="flex flex-wrap items-center justify-between gap-3 border-b border-gold-500/20 pb-4">
-              <div className="flex items-center gap-2 text-xs font-semibold text-gold-400">
-                <ShieldCheck className="h-4 w-4 text-emerald-400" />
-                <span className="tracking-wide uppercase">Free &amp; Legal Public Domain Science Book</span>
-              </div>
-              <span className="rounded-full bg-emerald-500/10 px-3 py-1 font-mono text-[11px] font-medium text-emerald-300 border border-emerald-500/20">
-                ✓ Open Access
-              </span>
-            </div>
-
-            <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4 text-xs">
-              <div className="rounded-2xl border border-[var(--border-color)] bg-white/[0.02] p-3.5">
-                <span className="text-[11px] text-[var(--text-secondary)]">Original Author</span>
-                <p className="mt-1 font-semibold text-[var(--text-primary)]">{bookDetails.originalAuthor || authorName}</p>
-              </div>
-              <div className="rounded-2xl border border-[var(--border-color)] bg-white/[0.02] p-3.5">
-                <span className="text-[11px] text-[var(--text-secondary)]">First Published</span>
-                <p className="mt-1 font-semibold text-[var(--text-primary)]">{bookDetails.firstPublished}</p>
-              </div>
-              <div className="rounded-2xl border border-[var(--border-color)] bg-white/[0.02] p-3.5">
-                <span className="text-[11px] text-[var(--text-secondary)]">Length / Pages</span>
-                <p className="mt-1 font-semibold text-[var(--text-primary)]">{bookDetails.pages ? `~${bookDetails.pages} pages` : 'Complete Edition'}</p>
-              </div>
-              <div className="rounded-2xl border border-[var(--border-color)] bg-white/[0.02] p-3.5">
-                <span className="text-[11px] text-[var(--text-secondary)]">Archived By</span>
-                <p className="mt-1 font-semibold text-[var(--text-primary)]">{bookDetails.archiveName || 'Internet Archive'}</p>
-              </div>
-            </div>
-
-            {/* Action Buttons: Read Online & Download */}
-            <div className="mt-6 flex flex-wrap items-center gap-3">
-              {bookDetails.readOnlineUrl && (
-                <a
-                  href={bookDetails.readOnlineUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-gold-500 to-amber-500 px-5 py-3 text-sm font-bold text-navy-950 shadow-lg shadow-gold-500/20 transition-all duration-200 hover:scale-[1.02] hover:shadow-gold-500/35"
-                >
-                  <BookOpen className="h-4 w-4" />
-                  <span>Read Online Free</span>
-                </a>
-              )}
-
-              {bookDetails.downloadPdfUrl && (
-                <a
-                  href={bookDetails.downloadPdfUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  download
-                  className="inline-flex items-center gap-2 rounded-xl border border-gold-500/40 bg-gold-500/10 px-4 py-3 text-sm font-semibold text-gold-300 transition-all duration-200 hover:bg-gold-500/20 hover:text-white"
-                >
-                  <Download className="h-4 w-4" />
-                  <FileText className="h-3.5 w-3.5" />
-                  <span>Download PDF</span>
-                </a>
-              )}
-
-              {bookDetails.downloadEpubUrl && (
-                <a
-                  href={bookDetails.downloadEpubUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  download
-                  className="inline-flex items-center gap-2 rounded-xl border border-[var(--border-color)] bg-white/[0.04] px-4 py-3 text-sm font-semibold text-[var(--text-primary)] transition-all duration-200 hover:border-gold-500/40 hover:bg-gold-500/10"
-                >
-                  <Smartphone className="h-4 w-4 text-gold-400" />
-                  <span>Download EPUB</span>
-                </a>
-              )}
-
-              {bookDetails.iaDetailsUrl && (
-                <a
-                  href={bookDetails.iaDetailsUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 px-3 py-3 text-xs font-medium text-[var(--text-secondary)] hover:text-gold-300 transition-colors"
-                >
-                  <ExternalLink className="h-3.5 w-3.5" />
-                  <span>{bookDetails.archiveName || 'Internet Archive'} Catalog</span>
-                </a>
-              )}
-            </div>
-          </div>
-        </div>
-      )}
-
-      {/* Article Body */}
+      {/* Article / Study Guide Body */}
       <div className="mx-auto max-w-4xl px-4 py-12 sm:px-6">
         <div className="rounded-3xl border border-[var(--border-color)] bg-[var(--bg-card)]/60 p-8 sm:p-12 backdrop-blur-xl shadow-2xl">
           <div className="text-[var(--text-secondary)]">
@@ -502,7 +412,13 @@ export default async function ArticleDetailPage({ params }: ArticleDetailProps) 
                 </p>
               </>
             )}
-            {bookGuide && <BookGuideSections guide={bookGuide} />}
+            {bookGuide && (
+              <BookGuideSections
+                guide={bookGuide}
+                title={article.title as string}
+                bookDetails={bookDetails}
+              />
+            )}
             {!isBook && articleFaqs.length > 0 && (
               <section aria-labelledby="article-faq-heading" className="mt-12 border-t border-[var(--border-color)] pt-8">
                 <h2 id="article-faq-heading" className="flex items-center gap-2 text-2xl font-bold text-[var(--text-primary)]">
@@ -520,6 +436,90 @@ export default async function ArticleDetailPage({ params }: ArticleDetailProps) 
               </section>
             )}
           </div>
+
+          {/* Primary Source Edition & Public-Domain Archive Access (placed below commentary) */}
+          {isBook && bookDetails && (
+            <div className="mt-12 rounded-2xl border border-gold-500/25 bg-gradient-to-br from-gold-500/8 via-[var(--bg-card)] to-[var(--bg-primary)] p-6">
+              <div className="flex flex-wrap items-center justify-between gap-3 border-b border-gold-500/20 pb-3">
+                <div className="flex items-center gap-2 text-xs font-semibold text-gold-400">
+                  <ShieldCheck className="h-4 w-4 text-emerald-400" />
+                  <span className="tracking-wide uppercase">Primary Source Edition &amp; Public-Domain Archive</span>
+                </div>
+                <span className="rounded-full bg-emerald-500/10 px-3 py-1 font-mono text-[11px] font-medium text-emerald-300 border border-emerald-500/20">
+                  Public Domain Reference
+                </span>
+              </div>
+
+              <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4 text-xs">
+                <div className="rounded-xl border border-[var(--border-color)] bg-white/[0.02] p-3">
+                  <span className="text-[11px] text-[var(--text-secondary)]">Original Author</span>
+                  <p className="mt-1 font-semibold text-[var(--text-primary)]">{bookDetails.originalAuthor || authorName}</p>
+                </div>
+                <div className="rounded-xl border border-[var(--border-color)] bg-white/[0.02] p-3">
+                  <span className="text-[11px] text-[var(--text-secondary)]">First Published</span>
+                  <p className="mt-1 font-semibold text-[var(--text-primary)]">{bookDetails.firstPublished}</p>
+                </div>
+                <div className="rounded-xl border border-[var(--border-color)] bg-white/[0.02] p-3">
+                  <span className="text-[11px] text-[var(--text-secondary)]">Edition Scope</span>
+                  <p className="mt-1 font-semibold text-[var(--text-primary)]">{bookDetails.pages ? `~${bookDetails.pages} pages` : 'Complete Historical Text'}</p>
+                </div>
+                <div className="rounded-xl border border-[var(--border-color)] bg-white/[0.02] p-3">
+                  <span className="text-[11px] text-[var(--text-secondary)]">Repository</span>
+                  <p className="mt-1 font-semibold text-[var(--text-primary)]">{bookDetails.archiveName || 'Internet Archive'}</p>
+                </div>
+              </div>
+
+              <div className="mt-5 flex flex-wrap items-center gap-3">
+                {bookDetails.readOnlineUrl && (
+                  <a
+                    href={bookDetails.readOnlineUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 rounded-xl bg-gold-500/15 border border-gold-500/40 px-4 py-2.5 text-xs font-semibold text-gold-300 transition-colors hover:bg-gold-500/25"
+                  >
+                    <BookOpen className="h-3.5 w-3.5" />
+                    <span>Inspect Primary Text at {bookDetails.archiveName || 'Archive'}</span>
+                  </a>
+                )}
+
+                {bookDetails.downloadPdfUrl && (
+                  <a
+                    href={bookDetails.downloadPdfUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 rounded-xl border border-[var(--border-color)] bg-white/[0.03] px-3.5 py-2.5 text-xs font-medium text-[var(--text-secondary)] transition-colors hover:border-gold-500/40 hover:text-[var(--text-primary)]"
+                  >
+                    <FileText className="h-3.5 w-3.5 text-gold-400" />
+                    <span>Archive PDF Scan</span>
+                  </a>
+                )}
+
+                {bookDetails.downloadEpubUrl && (
+                  <a
+                    href={bookDetails.downloadEpubUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 rounded-xl border border-[var(--border-color)] bg-white/[0.03] px-3.5 py-2.5 text-xs font-medium text-[var(--text-secondary)] transition-colors hover:border-gold-500/40 hover:text-[var(--text-primary)]"
+                  >
+                    <Smartphone className="h-3.5 w-3.5 text-gold-400" />
+                    <span>Archive EPUB</span>
+                  </a>
+                )}
+
+                {bookDetails.iaDetailsUrl && (
+                  <a
+                    href={bookDetails.iaDetailsUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 px-3 py-2.5 text-xs font-medium text-[var(--text-secondary)] hover:text-gold-300 transition-colors"
+                  >
+                    <ExternalLink className="h-3.5 w-3.5" />
+                    <span>Catalog Record</span>
+                  </a>
+                )}
+              </div>
+            </div>
+          )}
 
           {/* Tags */}
           {articleTags && articleTags.length > 0 && (

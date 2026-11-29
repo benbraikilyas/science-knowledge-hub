@@ -5,6 +5,7 @@ export const metadata = {
   alternates: { canonical: '/affiliate-disclosure' },
   title: 'Affiliate Disclosure',
   description: 'How Science Knowledge Hub may earn commissions from some links, and what that does not change.',
+  robots: { index: false, follow: true },
 };
 
 export default function AffiliateDisclosurePage() {
