@@ -57,20 +57,16 @@ function parseContentSections(content: string): ParsedSection[] {
   return sections.filter((section) => section.paragraphs.length > 0);
 }
 
-function headingToQuestion(heading: string, title: string): string {
-  // A heading that is already a question is used as written.
-  if (heading.trim().endsWith('?')) return heading.trim();
-  const cleanHeading = heading.replace(/[.?!]+$/, '').trim();
+function headingToNaturalQuestion(heading: string): string | null {
+  const cleanHeading = heading.trim();
+  if (cleanHeading.endsWith('?')) return cleanHeading;
 
-  if (/^(what|why|how|when|where|who|which|is|are|was|were|does|do|did|can|could|will|should)\b/i.test(cleanHeading)) {
-    return `${cleanHeading}?`;
+  // Only convert headings that are already true questions in structure (e.g. "How does X work").
+  if (/^(what|why|how|when|where|who|which)\s+(is|are|was|were|does|do|did|can|could|will|should)\b/i.test(cleanHeading)) {
+    return `${cleanHeading.replace(/[.!]+$/, '')}?`;
   }
 
-  if (/limit|risk|challenge|uncertainty|fail|constraint|tradeoff|trade-off/i.test(cleanHeading)) {
-    return `What are the main limitations and risks regarding ${cleanHeading.toLowerCase()}?`;
-  }
-
-  return `How does "${cleanHeading}" relate to ${title}?`;
+  return null;
 }
 
 export function getArticleTakeaways(content?: string, excerpt?: string): string[] {
@@ -85,28 +81,21 @@ export function getArticleTakeaways(content?: string, excerpt?: string): string[
 }
 
 export function getArticleFaqs(
-  title: string,
-  excerpt: string,
+  _title: string,
+  _excerpt: string,
   content?: string
 ): ArticleFaqItem[] {
   if (!content || !content.trim()) return [];
   const sections = parseContentSections(content);
-  if (sections.length === 0) return [];
+  const faqs: ArticleFaqItem[] = [];
 
-  const faqs: ArticleFaqItem[] = [
-    {
-      question: `What is the main takeaway of "${title}"?`,
-      answer: `${excerpt} ${firstSentences(sections[0].paragraphs[0], 1)}`.trim(),
-    },
-  ];
-
-  for (const section of sections.slice(1, 4)) {
+  for (const section of sections) {
+    const question = headingToNaturalQuestion(section.heading);
+    if (!question) continue;
     const answer = firstSentences(section.paragraphs.join(' '), 2);
     if (answer.length < 40) continue;
-    faqs.push({
-      question: headingToQuestion(section.heading, title),
-      answer,
-    });
+    faqs.push({ question, answer });
+    if (faqs.length >= 4) break;
   }
 
   return faqs;
@@ -152,7 +141,7 @@ const TAG_TO_HREF: Record<string, string> = {
   dna: '/categories/biology',
   biology: '/categories/biology',
   evolution: '/categories/biology',
-  'natural selection': '/articles/on-the-origin-of-species',
+  'natural selection': '/scientists/charles-darwin',
   neuroscience: '/categories/biology',
   medicine: '/categories/biology',
   'artificial intelligence': '/categories/artificial-intelligence',
@@ -184,7 +173,7 @@ const TAG_TO_HREF: Record<string, string> = {
   experiments: '/categories/scientific-experiments',
   instruments: '/articles/how-instruments-changed-what-science-could-know',
   'history of science': '/categories/history-of-science',
-  classics: '/categories/books',
+  classics: '/categories/history-of-science',
   'apollo 11': '/articles/apollo-11-engineering-behind-first-moon-landing',
   'history of zero': '/articles/who-invented-zero-history-of-zero',
   'riemann hypothesis': '/articles/has-the-riemann-hypothesis-been-proved-claude-lean-2026',

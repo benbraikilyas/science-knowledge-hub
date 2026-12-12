@@ -89,7 +89,8 @@ export async function generateMetadata({ params }: ArticleDetailProps) {
   const publicAuthor = getPublicArticleAuthor(article.author as { displayName?: string; avatar?: string } | undefined);
   const headline = (article.metaTitle as string) || (article.title as string);
   // Book searches usually include the author ("max planck theory of heat radiation").
-  const bookAuthor = (article.category as { slug?: string } | undefined)?.slug === 'books'
+  const isBook = (article.category as { slug?: string } | undefined)?.slug === 'books';
+  const bookAuthor = isBook
     ? (article.author as { displayName?: string } | undefined)?.displayName
     : undefined;
   const bookTitle = bookAuthor && `${article.title} by ${bookAuthor}`;
@@ -104,7 +105,7 @@ export async function generateMetadata({ params }: ArticleDetailProps) {
     authors: [publicAuthor.href
       ? { name: publicAuthor.displayName, url: publicAuthor.href }
       : { name: publicAuthor.displayName }],
-    robots: { index: hasOriginalContent, follow: true, 'max-image-preview': 'large' as const },
+    robots: { index: hasOriginalContent && !isBook, follow: true, 'max-image-preview': 'large' as const },
     openGraph: {
       title: article.title as string,
       description: article.excerpt as string,
@@ -233,16 +234,16 @@ export default async function ArticleDetailPage({ params }: ArticleDetailProps) 
         '@type': 'BreadcrumbList',
         itemListElement: isBook
           ? [
-              { '@type': 'ListItem', position: 1, name: 'Home', item: absoluteUrl('/') },
-              { '@type': 'ListItem', position: 2, name: 'Free Science Books', item: absoluteUrl('/categories/books') },
-              { '@type': 'ListItem', position: 3, name: article.title, item: pageUrl },
-            ]
+            { '@type': 'ListItem', position: 1, name: 'Home', item: absoluteUrl('/') },
+            { '@type': 'ListItem', position: 2, name: 'Free Science Books', item: absoluteUrl('/categories/books') },
+            { '@type': 'ListItem', position: 3, name: article.title, item: pageUrl },
+          ]
           : [
-              { '@type': 'ListItem', position: 1, name: 'Home', item: absoluteUrl('/') },
-              { '@type': 'ListItem', position: 2, name: 'Articles', item: absoluteUrl('/articles') },
-              { '@type': 'ListItem', position: 3, name: category.name, item: absoluteUrl(`/categories/${category.slug}`) },
-              { '@type': 'ListItem', position: 4, name: article.title, item: pageUrl },
-            ],
+            { '@type': 'ListItem', position: 1, name: 'Home', item: absoluteUrl('/') },
+            { '@type': 'ListItem', position: 2, name: 'Articles', item: absoluteUrl('/articles') },
+            { '@type': 'ListItem', position: 3, name: category.name, item: absoluteUrl(`/categories/${category.slug}`) },
+            { '@type': 'ListItem', position: 4, name: article.title, item: pageUrl },
+          ],
       },
     ],
   };

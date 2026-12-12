@@ -112,13 +112,11 @@ type CategorizableArticle = (typeof DEMO_ARTICLES)[number];
 const CATEGORY_MATCHERS: Record<string, (article: CategorizableArticle) => boolean> = {
   space: (a) =>
     a.category.slug === 'space' ||
-    a.category.slug === 'astronomy' ||
     a.category.slug === 'space-missions' ||
-    (a.tags ?? []).some((t) => /space|astronomy|cosmology|jwst|galaxy|mars|moon/i.test(t)),
+    (a.tags ?? []).some((t) => /spaceflight|cosmology|exoplanets|mars|moon|dark energy/i.test(t)),
   astronomy: (a) =>
     a.category.slug === 'astronomy' ||
-    a.category.slug === 'space' ||
-    (a.tags ?? []).some((t) => /astronomy|star|galaxy|telescope|constellation|cosmos|planet/i.test(t)),
+    (a.tags ?? []).some((t) => /astronomy|stars|galaxies|infrared astronomy|supernovae|telescope/i.test(t)),
   physics: (a) =>
     a.category.slug === 'physics' ||
     a.category.slug === 'quantum-physics' ||
@@ -174,8 +172,7 @@ export function selectArticlesForCategory(slug: string): CategorizableArticle[] 
     ? DEMO_ARTICLES.filter((a) => a.category.slug !== slug && matcher(a))
     : [];
   const secondaryArticles = secondary.filter((a) => a.category.slug !== 'books');
-  const secondaryBooks = secondary.filter((a) => a.category.slug === 'books').slice(0, 4);
-  return [...primary, ...secondaryArticles, ...secondaryBooks];
+  return [...primary, ...secondaryArticles];
 }
 
 const articleCountFor = (slug: string) => selectArticlesForCategory(slug).length;

@@ -32,6 +32,7 @@ export const metadata = {
   title: pageTitle(TITLE, SITE_NAME),
   description: DESCRIPTION,
   alternates: { canonical: '/science-myths' },
+  robots: { index: false, follow: true },
   openGraph: { type: 'article', url: absoluteUrl('/science-myths'), title: TITLE, description: DESCRIPTION },
 };
 

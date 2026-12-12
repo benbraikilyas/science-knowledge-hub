@@ -11,7 +11,7 @@ import { API_ENABLED } from '@/lib/site';
 export const metadata = {
   alternates: { canonical: '/sitemap' },
   title: 'Sitemap',
-  description: 'Complete directory of every page on Science Knowledge Hub: science articles, 2025–2026 research updates, 56 scientist profiles, 34 free books, reading guides, and tools.',
+  description: 'Complete directory of every page on Science Knowledge Hub: science articles, 2025–2026 research updates, 60 scientist profiles, 34 free books, reading guides, and tools.',
 };
 
 const NAV_LINKS = [
@@ -19,6 +19,10 @@ const NAV_LINKS = [
   { label: 'Articles & Explainers', href: '/articles' },
   { label: 'Scientific Categories', href: '/categories' },
   { label: 'Scientists Directory', href: '/scientists' },
+  { label: 'Famous Muslim Scientists', href: '/scientists/muslim-scientists' },
+  { label: 'Famous Women Scientists', href: '/scientists/women-scientists' },
+  { label: 'Scientists Who Believed in God', href: '/scientists/scientists-who-believed-in-god' },
+  { label: 'Science Myths Debunked', href: '/science-myths' },
   { label: 'Reading Guides', href: '/guides' },
   { label: 'Learning Paths', href: '/learn' },
   { label: 'Interactive Science Tools', href: '/tools' },

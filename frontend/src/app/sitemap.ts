@@ -7,7 +7,7 @@ import { SITE_URL, absoluteUrl } from '@/lib/site';
 // Built once as a plain file, so it also works on static hosting.
 export const dynamic = 'force-static';
 
-const DEFAULT_LAST_MODIFIED = new Date('2026-11-12T09:00:00Z');
+const DEFAULT_LAST_MODIFIED = new Date('2026-12-12T12:00:00Z');
 
 const STATIC_ROUTES = [
   '',
@@ -18,11 +18,12 @@ const STATIC_ROUTES = [
   '/scientists/muslim-scientists',
   '/scientists/women-scientists',
   '/scientists/scientists-who-believed-in-god',
-  '/science-myths',
   '/guides',
   '/learn',
   '/tools',
   '/editorial-policy',
+  '/sources',
+  '/contact',
   '/authors/sciencehub-editorial-team',
 ];
 
@@ -35,7 +36,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   const categories: MetadataRoute.Sitemap = DEMO_CATEGORIES
-    .filter((category) => category.articleCount > 0)
+    .filter((category) => category.articleCount > 0 && category.slug !== 'books')
     .map((category) => ({
       url: `${SITE_URL}/categories/${category.slug}`,
       lastModified: DEFAULT_LAST_MODIFIED,
@@ -52,13 +53,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   const publishableArticles = (
-    DEMO_ARTICLES as Array<(typeof DEMO_ARTICLES)[number] & { content?: string }>
-  ).filter((article) => article.content?.trim());
+    DEMO_ARTICLES as Array<(typeof DEMO_ARTICLES)[number] & { content?: string; updatedAt?: string }>
+  ).filter((article) => article.content?.trim() && article.category.slug !== 'books');
 
   const articles: MetadataRoute.Sitemap = publishableArticles.map((article) => ({
     url: `${SITE_URL}/articles/${article.slug}`,
     images: article.featuredImage ? [absoluteUrl(article.featuredImage)] : [],
-    lastModified: new Date(article.publishedAt),
+    lastModified: new Date(article.updatedAt || article.publishedAt),
     changeFrequency: 'monthly',
     priority: 0.8,
   }));

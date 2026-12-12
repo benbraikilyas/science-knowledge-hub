@@ -92,7 +92,7 @@ export async function generateMetadata({ params }: CategoryDetailProps) {
     title: pageTitle(title, SITE_NAME),
     description,
     alternates: { canonical: `/categories/${slug}` },
-    robots: { index: articles.length > 0, follow: true },
+    robots: { index: articles.length > 0 && slug !== 'books', follow: true },
     openGraph: {
       type: 'website',
       siteName: SITE_NAME,
