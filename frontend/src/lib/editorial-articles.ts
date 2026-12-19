@@ -1,6 +1,7 @@
 import { getNewsArticleImage } from './news-article';
 import { SPACEX_EDITORIAL_ARTICLES } from './editorial-articles-spacex';
 import { IDEAS_EDITORIAL_ARTICLES } from './editorial-articles-ideas';
+import { DEC2026_EDITORIAL_ARTICLES } from './editorial-articles-dec2026';
 
 // Original ScienceHub editorial articles.
 // Each article synthesizes multiple named sources and is written for this project.
@@ -792,4 +793,5 @@ Even though no cryptographically relevant fault-tolerant quantum computer exists
   }),
   ...SPACEX_EDITORIAL_ARTICLES,
   ...IDEAS_EDITORIAL_ARTICLES,
+  ...DEC2026_EDITORIAL_ARTICLES,
 ];

@@ -131,7 +131,7 @@ const CATEGORY_MATCHERS: Record<string, (article: CategorizableArticle) => boole
     /apollo-11|bell-tests|instruments|origin-of-species|principia|relativity|sidereus-nuncius/i.test(a.slug),
   'scientific-theories': (a) =>
     a.category.slug === 'scientific-theories' ||
-    /relativity|dark-matter|origin-of-species|principia|heat-radiation|thermodynamics|science-and-hypothesis|new-physics|evol/i.test(a.slug),
+    /relativity|dark-matter|germ-theory|double-slit|quantum-entanglement|new-physics|evol/i.test(a.slug),
   'scientific-experiments': (a) =>
     a.category.slug === 'scientific-experiments' ||
     /bell-tests|instruments|candle|opticks|two-new-sciences|faraday|alice-lead-to-gold|beyond-epica|microns/i.test(a.slug),

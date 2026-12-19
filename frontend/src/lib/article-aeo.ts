@@ -1,5 +1,5 @@
 import type { ArticleListItem, ScientistListItem } from './types';
-import { selectArticlesForCategory } from './constants';
+import { DEMO_ARTICLES, selectArticlesForCategory } from './constants';
 import { DEMO_SCIENTISTS } from './scientists';
 import { toArticleListItem } from './article-list';
 
@@ -291,4 +291,59 @@ export function getCategoryScientists(slug: string, limit = 8): ScientistListIte
   const filterFn = CATEGORY_SCIENTIST_FILTER[slug];
   if (!filterFn) return [];
   return DEMO_SCIENTISTS.filter(filterFn).slice(0, limit);
+}
+
+export function getScientistPrimaryCategory(
+  field: string,
+  group?: string
+): { name: string; href: string } {
+  if (/quantum|nuclear|atomic/i.test(field)) {
+    return { name: 'Quantum Physics', href: '/categories/quantum-physics' };
+  }
+  if (/astronomy|cosmology|astrophysics|aerospace/i.test(field)) {
+    return { name: 'Astronomy & Space', href: '/categories/astronomy' };
+  }
+  if (/biology|medicine|genetics|microbiology|ecology|chemistry/i.test(field) || group === 'Life Sciences') {
+    return { name: 'Biology & Life Sciences', href: '/categories/biology' };
+  }
+  if (/computing|software|algorithm|information|web|wireless/i.test(field) || group === 'Computing & Algorithms') {
+    return { name: 'Artificial Intelligence & Computing', href: '/categories/artificial-intelligence' };
+  }
+  if (/math|algebra|geometry|trigonometry/i.test(field)) {
+    return { name: 'Mathematics', href: '/categories/mathematics' };
+  }
+  if (group === 'Arab & Muslim Pioneers') {
+    return { name: 'History of Science', href: '/categories/history-of-science' };
+  }
+  return { name: 'Physics & Scientific Theories', href: '/categories/scientific-theories' };
+}
+
+export function getScientistRelatedArticles(
+  slug: string,
+  name: string,
+  field: string,
+  group?: string,
+  limit = 4
+): ArticleListItem[] {
+  const nonBooks = DEMO_ARTICLES.filter((article) => article.category.slug !== 'books');
+  const primaryCat = getScientistPrimaryCategory(field, group).href.replace('/categories/', '');
+  const categoryPool = new Set(selectArticlesForCategory(primaryCat).map((a) => a.slug));
+  const lastName = name.split(' ').slice(-1)[0].replace(/[()]/g, '');
+
+  const scored = nonBooks.map((article) => {
+    let score = 0;
+    const content = `${article.title} ${article.excerpt} ${(article as { content?: string }).content || ''}`;
+    if (content.includes(name) || (lastName.length >= 5 && content.includes(lastName))) score += 5;
+    if ((article.tags ?? []).some((tag) => field.toLowerCase().includes(tag.toLowerCase()))) score += 3;
+    if (categoryPool.has(article.slug)) score += 2;
+    if (group === 'Arab & Muslim Pioneers' && /baghdad|zero|scientific-breakthroughs/i.test(article.slug)) score += 4;
+    if (slug === 'louis-pasteur' && /germ-theory|crispr|scientific-theory/i.test(article.slug)) score += 6;
+    return { article, score };
+  });
+
+  return scored
+    .filter((entry) => entry.score > 0)
+    .sort((a, b) => b.score - a.score)
+    .slice(0, limit)
+    .map((entry) => toArticleListItem(entry.article));
 }

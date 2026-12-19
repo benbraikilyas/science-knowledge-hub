@@ -33,7 +33,7 @@ export const SEO_TITLES: Record<string, string> = {
   'amazon-vulcan-force-feedback-warehouse-robot-2025':
     'Amazon Vulcan Adds Force Feedback to Picking and Stowing',
   'personalized-base-editing-infant-cps1-deficiency-2025':
-    'Baby KJ: The First Personalized CRISPR Base Editing Treatment',
+    'Baby KJ: Personalized CRISPR Base Editing for One Infant',
   'microns-mouse-visual-cortex-connectome-2025':
     'MICrONS Paper Explained: Mouse Visual Cortex Connectome',
   'llama-4-open-weight-multimodal-mixture-experts-2025':
@@ -82,6 +82,14 @@ export const SEO_TITLES: Record<string, string> = {
     'Theory vs Law vs Hypothesis: The Difference, With Examples',
   'double-slit-experiment-explained':
     'Double-Slit Experiment Explained Simply: The Observer Effect',
+  'germ-theory-of-disease-louis-pasteur-swan-neck-flask':
+    'Germ Theory: How Louis Pasteur Proved Microbes Cause Illness',
+  'how-scientific-paradigms-shift-phlogiston-aether-relativity':
+    'How Scientific Paradigms Shift: From Aether to Relativity',
+  'crispr-vs-base-editing-vs-prime-editing-explained':
+    'CRISPR vs Base Editing vs Prime Editing Explained',
+  'how-ai-reasoning-models-work-test-time-compute':
+    'How AI Reasoning Models Work: Test-Time Compute Explained',
 };
 
 export const SEO_DESCRIPTIONS: Record<string, string> = {
@@ -159,6 +167,14 @@ export const SEO_DESCRIPTIONS: Record<string, string> = {
     'Single electrons at two slits still build an interference pattern, until you record which slit they used. The experiment, the math and the observer myth.',
   'the-expression-of-the-emotions-in-man-and-animals':
     'Darwin’s pioneering study linking facial expression, biological communication and evolutionary continuity across species.',
+  'germ-theory-of-disease-louis-pasteur-swan-neck-flask':
+    'How Louis Pasteur’s swan-neck flask experiment and Robert Koch’s postulates disproved spontaneous generation and founded germ theory.',
+  'how-scientific-paradigms-shift-phlogiston-aether-relativity':
+    'Why discarded models like phlogiston and the luminiferous aether fell to experimental anomalies, and how new scientific paradigms replace old laws.',
+  'crispr-vs-base-editing-vs-prime-editing-explained':
+    'Compare classic CRISPR-Cas9, base editing, and prime editing: DNA cut types, indel risks, precision limits, and clinical applications.',
+  'how-ai-reasoning-models-work-test-time-compute':
+    'How test-time compute and verifiable reinforcement learning turn standard LLMs into reasoning models, and where thinking tokens still fail.',
 };
 
 // Keep the brand suffix only when the whole title still fits in 60 characters.

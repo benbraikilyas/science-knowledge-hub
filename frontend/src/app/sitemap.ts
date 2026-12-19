@@ -7,7 +7,7 @@ import { SITE_URL, absoluteUrl } from '@/lib/site';
 // Built once as a plain file, so it also works on static hosting.
 export const dynamic = 'force-static';
 
-const DEFAULT_LAST_MODIFIED = new Date('2026-12-12T12:00:00Z');
+const DEFAULT_LAST_MODIFIED = new Date('2026-12-19T14:00:00Z');
 
 const STATIC_ROUTES = [
   '',

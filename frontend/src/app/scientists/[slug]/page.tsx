@@ -4,6 +4,7 @@ import { fetchScientist } from '@/lib/api';
 import SafeImage from '@/components/SafeImage';
 import { DEMO_SCIENTISTS } from '@/lib/scientists';
 import { getScientistDeepDive } from '@/lib/scientist-deep-dives';
+import { getScientistPrimaryCategory, getScientistRelatedArticles } from '@/lib/article-aeo';
 import { collectionsForScientist } from '@/lib/scientist-collections';
 import { pageTitle } from '@/lib/seo-copy';
 import { ArrowLeft, Award, Quote, BookOpen, CalendarDays, CircleHelp, Compass, ExternalLink, Lightbulb, SearchCheck, Sprout, Target } from 'lucide-react';
@@ -101,6 +102,8 @@ export default async function ScientistDetailPage({ params }: ScientistDetailPro
   const famousQuotes = (scientist.famousQuotes as string[]) || [];
   const awards = (scientist.awards as string[]) || [];
   const deepDive = getScientistDeepDive(slug);
+  const primaryCategory = getScientistPrimaryCategory(field, group);
+  const relatedArticles = getScientistRelatedArticles(slug, name, field, group, 4);
   const pageUrl = absoluteUrl(`/scientists/${slug}`);
   const profilePage = {
     '@type': 'ProfilePage', '@id': pageUrl, url: pageUrl, name, inLanguage: 'en',
@@ -435,6 +438,28 @@ export default async function ScientistDetailPage({ params }: ScientistDetailPro
                     </li>
                   ))}
                 </ul>
+              </nav>
+            )}
+
+            {relatedArticles.length > 0 && (
+              <nav aria-labelledby="related-articles-hub" className="rounded-3xl border border-[var(--border-color)] bg-[var(--bg-card)]/60 p-6 backdrop-blur-xl">
+                <h2 id="related-articles-hub" className="text-sm font-bold uppercase tracking-wider text-[var(--text-primary)] mb-4">
+                  Related Articles &amp; Topic Hub
+                </h2>
+                <ul className="space-y-3 text-sm">
+                  {relatedArticles.map((article) => (
+                    <li key={article.slug}>
+                      <Link href={`/articles/${article.slug}`} className="text-[var(--text-secondary)] transition-colors hover:text-gold-300">
+                        {article.title}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+                <div className="mt-4 border-t border-[var(--border-color)] pt-3">
+                  <Link href={primaryCategory.href} className="text-xs font-semibold text-gold-400 transition-colors hover:text-gold-300">
+                    Explore {primaryCategory.name} &rarr;
+                  </Link>
+                </div>
               </nav>
             )}
 
